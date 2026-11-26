@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,65:111111,100:241b08&height=220&section=header&text=Null%20Development&fontSize=48&fontColor=c9a84c&fontAlignY=40&animation=fadeIn&desc=Software%20sob%20medida%20%7C%20Sistemas%20web%20%7C%20Produtos%20digitais&descSize=15&descColor=b7a36b&descAlignY=61"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171A1E,65:626B72,100:C97855&height=220&section=header&text=Null%20Development&fontSize=48&fontColor=F3F1EB&fontAlignY=40&animation=fadeIn&desc=Software%20sob%20medida%20%7C%20Sistemas%20web%20%7C%20Produtos%20digitais&descSize=15&descColor=AAB0B4&descAlignY=61"/>
 
 ### Tecnologia aplicada a problemas reais.
 
@@ -9,13 +9,13 @@ Desenvolvemos sistemas, plataformas e produtos digitais para transformar process
 <br/>
 
 <a href="https://nulldev.com.br">
-  <img src="https://img.shields.io/badge/Website-nulldev.com.br-c9a84c?style=for-the-badge&labelColor=0a0a0a" />
+  <img src="https://img.shields.io/badge/Website-nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E" />
 </a>
 <a href="mailto:contato@nulldev.com.br">
-  <img src="https://img.shields.io/badge/Contato-contato%40nulldev.com.br-c9a84c?style=for-the-badge&labelColor=0a0a0a&logo=gmail&logoColor=c9a84c" />
+  <img src="https://img.shields.io/badge/Contato-contato%40nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=gmail&logoColor=C97855" />
 </a>
 <a href="https://www.linkedin.com/in/pedrodevfull/">
-  <img src="https://img.shields.io/badge/LinkedIn-Nulldevelopment-c9a84c?style=for-the-badge&labelColor=0a0a0a&logo=linkedin&logoColor=c9a84c" />
+  <img src="https://img.shields.io/badge/LinkedIn-Nulldevelopment-C97855?style=for-the-badge&labelColor=171A1E&logo=linkedin&logoColor=C97855" />
 </a>
 
 </div>
@@ -170,7 +170,7 @@ Conte um pouco sobre o seu desafio. Vamos entender o cenário e avaliar como a t
 <div align="center">
 
 <a href="mailto:contato@nulldev.com.br">
-  <img src="https://img.shields.io/badge/Fale_com_a_Null_Development-contato%40nulldev.com.br-c9a84c?style=for-the-badge&labelColor=0a0a0a&logo=gmail&logoColor=c9a84c" />
+  <img src="https://img.shields.io/badge/Fale_com_a_Null_Development-contato%40nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=gmail&logoColor=C97855" />
 </a>
 
 <br/><br/>
@@ -181,4 +181,4 @@ Conte um pouco sobre o seu desafio. Vamos entender o cenário e avaliar como a t
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241b08,60:111111,100:090909&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C97855,60:626B72,100:171A1E&height=110&section=footer"/>
