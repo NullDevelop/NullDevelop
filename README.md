@@ -9,13 +9,13 @@ Desenvolvemos sistemas, plataformas e produtos digitais para transformar process
 <br/>
 
 <a href="https://nulldev.com.br">
-  <img src="https://img.shields.io/badge/Website-nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E" />
+  <img src="https://img.shields.io/badge/Website-nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=googlechrome&logoColor=F3F1EB" />
 </a>
 <a href="mailto:contato@nulldev.com.br">
-  <img src="https://img.shields.io/badge/Contato-contato%40nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=gmail&logoColor=C97855" />
+  <img src="https://img.shields.io/badge/Contato-contato%40nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=gmail&logoColor=F3F1EB" />
 </a>
 <a href="https://www.linkedin.com/in/pedrodevfull/">
-  <img src="https://img.shields.io/badge/LinkedIn-Nulldevelopment-C97855?style=for-the-badge&labelColor=171A1E&logo=linkedin&logoColor=C97855" />
+  <img src="https://img.shields.io/badge/LinkedIn-Nulldevelopment-C97855?style=for-the-badge&labelColor=171A1E&logo=linkedin&logoColor=F3F1EB" />
 </a>
 
 </div>
@@ -60,7 +60,7 @@ Plataforma multiempresa para organizar a operação de oficinas, conectando orç
 - Integração com WhatsApp
 - Painel administrativo e trilha de auditoria
 
-[ Acessar o produto ](https://autosystem.nulldev.com.br) · [ Código-fonte ](https://github.com/opedrodotdev/autosystem)
+[Acessar o produto](https://autosystem.nulldev.com.br) · [Código-fonte](https://github.com/opedrodotdev/autosystem)
 
 </td>
     <td width="50%" valign="top">
@@ -76,7 +76,7 @@ Sistema de publicação e gestão de conteúdo para equipes editoriais, com edit
 - Newsletter com confirmação de inscrição
 - Gestão própria de mídia
 
-[ Acessar a plataforma ](https://narrativa.blog) · [ Código-fonte ](https://github.com/nulldevelop/narrativa-blog)
+[Acessar a plataforma](https://narrativa.blog) · [Código-fonte](https://github.com/nulldevelop/narrativa-blog)
 
 </td>
   </tr>
@@ -93,7 +93,7 @@ Site institucional e sistema de consulta de disponibilidade para hospedagem em c
 - Interface responsiva e experiência visual personalizada
 - Publicação otimizada em CDN
 
-[ Acessar o site ](https://ranchocapivari.com.br)
+[Acessar o site](https://ranchocapivari.com.br)
 
 </td>
     <td width="50%" valign="top">
@@ -109,7 +109,7 @@ Sistema de ponto de venda voltado a adegas, lojas de bebidas e tabacarias, pensa
 - Estrutura para balcão, mesas e comandas
 - Arquitetura multiempresa
 
-[ Conhecer o projeto ](https://saideirapdv.com.br)
+[Conhecer o projeto](https://saideirapdv.com.br)
 
 </td>
   </tr>
@@ -170,7 +170,7 @@ Conte um pouco sobre o seu desafio. Vamos entender o cenário e avaliar como a t
 <div align="center">
 
 <a href="mailto:contato@nulldev.com.br">
-  <img src="https://img.shields.io/badge/Fale_com_a_Null_Development-contato%40nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=gmail&logoColor=C97855" />
+  <img src="https://img.shields.io/badge/Fale_com_a_Null_Development-contato%40nulldev.com.br-C97855?style=for-the-badge&labelColor=171A1E&logo=gmail&logoColor=F3F1EB" />
 </a>
 
 <br/><br/>
